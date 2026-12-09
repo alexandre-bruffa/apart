@@ -1,0 +1,19 @@
+:root{color-scheme:light;--ink:#141414;--paper:#FAFAF8;--blue:#1E4FA3;--yellow:#F5C518}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 Futura,Jost,"Century Gothic",-apple-system,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 20px 64px}
+header{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+header img{width:76px;height:76px;border:4px solid var(--ink);flex:none}
+h1{font-size:36px;line-height:1.1;margin:0}
+.sub{margin:4px 0 0}
+h2{font-size:23px;line-height:1.25;margin:36px 0 10px}
+a{color:var(--blue)}
+.card{border:4px solid var(--ink);padding:20px}
+.yellow{background:var(--yellow)}
+.card>:first-child{margin-top:0}
+.card>:last-child{margin-bottom:0}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:12px 20px;overflow-wrap:anywhere}
+details{border-top:3px solid var(--ink);padding:14px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0}
+footer{border-top:3px solid var(--ink);margin-top:40px;padding-top:16px;font-size:16px}
